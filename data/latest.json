@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01 23:04:45",
+  "updated": "2026-12-02 00:20:28",
   "default": "beijing",
   "sections": [
     {
       "section": "quanguo",
       "name": "全网(全国)",
       "total": 3012,
-      "updated": "2026-12-01 22:38:33"
+      "updated": "2026-12-02 00:17:43"
     },
     {
       "section": "anhui",
@@ -42,7 +42,7 @@
       "section": "guangdong",
       "name": "广东",
       "total": 3455,
-      "updated": "2026-12-01 22:55:18"
+      "updated": "2026-12-02 00:19:44"
     },
     {
       "section": "guangxi",
@@ -90,7 +90,7 @@
       "section": "hunan",
       "name": "湖南",
       "total": 1621,
-      "updated": "2026-12-01 22:54:10"
+      "updated": "2026-12-02 00:18:53"
     },
     {
       "section": "jiangsu",
@@ -192,7 +192,7 @@
       "section": "zhejiang",
       "name": "浙江",
       "total": 1336,
-      "updated": "2026-12-01 22:47:26"
+      "updated": "2026-12-02 00:20:28"
     }
   ],
   "quanguo_total": 3012,
